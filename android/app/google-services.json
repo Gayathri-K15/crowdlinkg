@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254839910463",
+    "project_id": "crowdlinkg",
+    "storage_bucket": "crowdlinkg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254839910463:android:4dfdfdb905d1867958488a",
+        "android_client_info": {
+          "package_name": "com.example.crowdlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTIjsylebjIKbAoiGI2xmfWeWw-qaY_Es"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
